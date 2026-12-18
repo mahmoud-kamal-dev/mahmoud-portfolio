@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="6" fill="#0B0B0C"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="3" fill="none" stroke="#C9A55C" stroke-opacity=".55"/>
+  <text x="32" y="41.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="24" fill="#EFEBE2" letter-spacing="1">MK</text>
+</svg>
